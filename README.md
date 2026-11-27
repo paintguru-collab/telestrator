@@ -1,0 +1,2 @@
+# telestrator
+Stand alone telestrator
